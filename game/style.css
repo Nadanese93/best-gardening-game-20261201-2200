@@ -1,0 +1,25 @@
+/* Oasis Bloom — page shell. One job: centre the canvas on sand. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #e8c98a; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+main { text-align: center; }
+canvas {
+  display: block;
+  margin: 0 auto;
+  background: #ecd3a0;
+  border-radius: 8px;
+  box-shadow: 0 8px 32px rgba(74, 47, 29, 0.35);
+  cursor: pointer;
+}
+.hint {
+  color: #4a2f1d;
+  font-size: 14px;
+  margin: 10px 0 0;
+  max-width: 900px;
+}
